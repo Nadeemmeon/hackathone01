@@ -1,0 +1,39 @@
+{
+  "/hackathone01/-3cc": {
+    "__comp": "5e95c892",
+    "__context": {
+      "plugin": "f99a1a03"
+    }
+  },
+  "/hackathone01/-f80": {
+    "__comp": "a7bd4aaa",
+    "version": "935f2afb"
+  },
+  "/hackathone01/-850": {
+    "__comp": "a94703ab"
+  },
+  "/hackathone01/intro-ccb": {
+    "__comp": "17896441",
+    "content": "0e384e19"
+  },
+  "/hackathone01/physical-ai-robotics/-389": {
+    "__comp": "17896441",
+    "content": "01ffc3b7"
+  },
+  "/hackathone01/physical-ai-robotics/chapter-1-ros2-architecture-857": {
+    "__comp": "17896441",
+    "content": "620155f3"
+  },
+  "/hackathone01/physical-ai-robotics/chapter-2-python-agents-8cd": {
+    "__comp": "17896441",
+    "content": "2997b982"
+  },
+  "/hackathone01/physical-ai-robotics/chapter-3-urdf-modeling-eba": {
+    "__comp": "17896441",
+    "content": "93176c07"
+  },
+  "/hackathone01/physical-ai-robotics/learning-objectives-d56": {
+    "__comp": "17896441",
+    "content": "fb93a9d2"
+  }
+}

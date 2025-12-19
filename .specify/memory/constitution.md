@@ -1,55 +1,41 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: N/A → 1.0.0 (initial creation)
+- Modified principles: N/A (new constitution)
+- Added sections: All principles and sections for AI/Spec-Driven Book with Embedded RAG Chatbot project
+- Removed sections: N/A
+- Templates requiring updates: ✅ updated / ⚠ pending (none needed for initial creation)
+- Follow-up TODOs: None
+-->
+# AI/Spec-Driven Book with Embedded RAG Chatbot Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Specification-First Development
+Specification-first development using Spec-Kit Plus; All features must be fully specified before implementation begins; Clear acceptance criteria required for every deliverable.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Accuracy and Retrieval-Grounded Responses
+Chatbot responses must be strictly grounded in retrieved content; No hallucination allowed - respond "answer not available" when context is insufficient; All answers must cite specific sources from the book content.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Technical Clarity for Readers
+Documentation and code must be clear and understandable to technical readers; All architectural decisions must be explained with rationale; Complex concepts should be broken down into digestible parts.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Reproducibility and Modularity
+All processes must be automated and repeatable from a clean repository state; Components should be modular and independently deployable; Clear separation between book content, backend services, and chatbot functionality.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Docusaurus-Based Documentation
+Book content must be authored in Docusaurus using `.md` files only; All navigation and structure follows Docusaurus conventions; Content is optimized for web-based reading and search.
 
-### [PRINCIPLE_6_NAME]
+### VI. Free-Tier Resource Compliance
+All infrastructure must operate within free-tier limits of selected services (Qdrant Cloud, Neon Serverless Postgres); Resource usage is monitored and optimized to prevent unexpected costs; Deployment process respects service limitations and quotas.
 
+## Technology Stack Requirements
+Backend built with FastAPI for performance and ease of development; OpenAI Agents/ChatKit SDKs for intelligent chatbot functionality; Qdrant Cloud for vector storage and retrieval; Neon Serverless Postgres for relational data persistence; GitHub Pages for static book hosting.
 
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Development Workflow
+Development follows Claude Code + Spec-Kit Plus methodology; All code changes must pass automated tests before merging; Continuous integration ensures reproducible builds; Branch-based workflow with feature branches and pull requests for code review.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This constitution governs all development activities for the AI/Spec-Driven Book project; All team members must comply with these principles; Amendments require explicit documentation and approval process; Regular compliance reviews ensure adherence to established practices.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-19 | **Last Amended**: 2025-12-19

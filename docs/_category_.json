@@ -1,0 +1,8 @@
+{
+  "label": "Physical AI & Humanoid Robotics",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "Educational content on ROS 2, AI agents, and URDF modeling for humanoid robots."
+  }
+}

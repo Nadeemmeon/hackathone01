@@ -1,0 +1,58 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/hackathone01/",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/hackathone01/",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "intro",
+              "path": "/hackathone01/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "physical-ai-robotics/chapter-1-ros2-architecture",
+              "path": "/hackathone01/physical-ai-robotics/chapter-1-ros2-architecture",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "physical-ai-robotics/chapter-2-python-agents",
+              "path": "/hackathone01/physical-ai-robotics/chapter-2-python-agents",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "physical-ai-robotics/chapter-3-urdf-modeling",
+              "path": "/hackathone01/physical-ai-robotics/chapter-3-urdf-modeling",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "physical-ai-robotics/index",
+              "path": "/hackathone01/physical-ai-robotics/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "physical-ai-robotics/learning-objectives",
+              "path": "/hackathone01/physical-ai-robotics/learning-objectives",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/hackathone01/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

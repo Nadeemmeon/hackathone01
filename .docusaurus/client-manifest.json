@@ -1,0 +1,211 @@
+{
+  "entrypoints": [
+    "main"
+  ],
+  "origins": {
+    "237": [
+      237
+    ],
+    "17896441": [
+      869,
+      401
+    ],
+    "main": [
+      354,
+      869,
+      792
+    ],
+    "runtime~main": [
+      792,
+      869,
+      354
+    ],
+    "01ffc3b7": [
+      597
+    ],
+    "0e384e19": [
+      976
+    ],
+    "2997b982": [
+      45
+    ],
+    "5e95c892": [
+      647
+    ],
+    "620155f3": [
+      733
+    ],
+    "93176c07": [
+      649
+    ],
+    "935f2afb": [
+      581
+    ],
+    "a7bd4aaa": [
+      98
+    ],
+    "a94703ab": [
+      869,
+      48
+    ],
+    "f99a1a03": [
+      407
+    ],
+    "fb93a9d2": [
+      951
+    ],
+    "styles": [
+      48,
+      354,
+      401,
+      792,
+      869
+    ]
+  },
+  "assets": {
+    "45": {
+      "js": [
+        {
+          "file": "assets/js/2997b982.e968d303.js",
+          "hash": "d946b8c5fa406537",
+          "publicPath": "/hackathone01/assets/js/2997b982.e968d303.js"
+        }
+      ]
+    },
+    "48": {
+      "js": [
+        {
+          "file": "assets/js/a94703ab.77b85595.js",
+          "hash": "cffe2d767dc9cf6d",
+          "publicPath": "/hackathone01/assets/js/a94703ab.77b85595.js"
+        }
+      ]
+    },
+    "98": {
+      "js": [
+        {
+          "file": "assets/js/a7bd4aaa.66fcd319.js",
+          "hash": "e4b8b2ec9bd667a1",
+          "publicPath": "/hackathone01/assets/js/a7bd4aaa.66fcd319.js"
+        }
+      ]
+    },
+    "237": {
+      "js": [
+        {
+          "file": "assets/js/237.f82c6a07.js",
+          "hash": "86b18b9c2b5a956d",
+          "publicPath": "/hackathone01/assets/js/237.f82c6a07.js"
+        }
+      ]
+    },
+    "354": {
+      "js": [
+        {
+          "file": "assets/js/runtime~main.d61d2b82.js",
+          "hash": "2578f75366826593",
+          "publicPath": "/hackathone01/assets/js/runtime~main.d61d2b82.js"
+        }
+      ]
+    },
+    "401": {
+      "js": [
+        {
+          "file": "assets/js/17896441.4f42dc29.js",
+          "hash": "1e50e382848c8295",
+          "publicPath": "/hackathone01/assets/js/17896441.4f42dc29.js"
+        }
+      ]
+    },
+    "407": {
+      "js": [
+        {
+          "file": "assets/js/f99a1a03.4cd771aa.js",
+          "hash": "eef32c4d43b3ef1d",
+          "publicPath": "/hackathone01/assets/js/f99a1a03.4cd771aa.js"
+        }
+      ]
+    },
+    "581": {
+      "js": [
+        {
+          "file": "assets/js/935f2afb.dd782b18.js",
+          "hash": "3fa0767f6336685f",
+          "publicPath": "/hackathone01/assets/js/935f2afb.dd782b18.js"
+        }
+      ]
+    },
+    "597": {
+      "js": [
+        {
+          "file": "assets/js/01ffc3b7.5ba0a830.js",
+          "hash": "498dbbc2aace5bf3",
+          "publicPath": "/hackathone01/assets/js/01ffc3b7.5ba0a830.js"
+        }
+      ]
+    },
+    "647": {
+      "js": [
+        {
+          "file": "assets/js/5e95c892.4b9ed891.js",
+          "hash": "9f15c90c7b653e9f",
+          "publicPath": "/hackathone01/assets/js/5e95c892.4b9ed891.js"
+        }
+      ]
+    },
+    "649": {
+      "js": [
+        {
+          "file": "assets/js/93176c07.ad7d1a0f.js",
+          "hash": "a0dc150f821d4cd2",
+          "publicPath": "/hackathone01/assets/js/93176c07.ad7d1a0f.js"
+        }
+      ]
+    },
+    "733": {
+      "js": [
+        {
+          "file": "assets/js/620155f3.a3ad9b21.js",
+          "hash": "ac861cbc7cf8f1fc",
+          "publicPath": "/hackathone01/assets/js/620155f3.a3ad9b21.js"
+        }
+      ]
+    },
+    "792": {
+      "js": [
+        {
+          "file": "assets/js/main.498df75a.js",
+          "hash": "857747376e15d27b",
+          "publicPath": "/hackathone01/assets/js/main.498df75a.js"
+        }
+      ]
+    },
+    "869": {
+      "css": [
+        {
+          "file": "assets/css/styles.5d23890d.css",
+          "hash": "066ba970fad9a89a",
+          "publicPath": "/hackathone01/assets/css/styles.5d23890d.css"
+        }
+      ]
+    },
+    "951": {
+      "js": [
+        {
+          "file": "assets/js/fb93a9d2.d50ff9de.js",
+          "hash": "6154a4817b39b013",
+          "publicPath": "/hackathone01/assets/js/fb93a9d2.d50ff9de.js"
+        }
+      ]
+    },
+    "976": {
+      "js": [
+        {
+          "file": "assets/js/0e384e19.b1f8a6bd.js",
+          "hash": "d4c400591f84e45f",
+          "publicPath": "/hackathone01/assets/js/0e384e19.b1f8a6bd.js"
+        }
+      ]
+    }
+  }
+}
