@@ -1,0 +1,102 @@
+{
+  "pluginId": "default",
+  "version": "current",
+  "label": "Next",
+  "banner": null,
+  "badge": false,
+  "noIndex": false,
+  "className": "docs-version-current",
+  "isLast": true,
+  "docsSidebars": {
+    "tutorialSidebar": [
+      {
+        "type": "link",
+        "label": "Introduction",
+        "href": "/hackathone01/intro",
+        "docId": "intro",
+        "unlisted": false
+      },
+      {
+        "type": "category",
+        "label": "Physical AI & Humanoid Robotics",
+        "items": [
+          {
+            "type": "link",
+            "label": "The Robotic Nervous System (ROS 2)",
+            "href": "/hackathone01/physical-ai-robotics/",
+            "docId": "physical-ai-robotics/index",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Learning Objectives",
+            "href": "/hackathone01/physical-ai-robotics/learning-objectives",
+            "docId": "physical-ai-robotics/learning-objectives",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Chapter 1: ROS 2 Architecture for Humanoids",
+            "href": "/hackathone01/physical-ai-robotics/chapter-1-ros2-architecture",
+            "docId": "physical-ai-robotics/chapter-1-ros2-architecture",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Chapter 2: Python Agents and Robot Control",
+            "href": "/hackathone01/physical-ai-robotics/chapter-2-python-agents",
+            "docId": "physical-ai-robotics/chapter-2-python-agents",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Chapter 3: Modeling the Body with URDF",
+            "href": "/hackathone01/physical-ai-robotics/chapter-3-urdf-modeling",
+            "docId": "physical-ai-robotics/chapter-3-urdf-modeling",
+            "unlisted": false
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      }
+    ]
+  },
+  "docs": {
+    "intro": {
+      "id": "intro",
+      "title": "Introduction",
+      "description": "Welcome to the educational module on Physical AI & Humanoid Robotics. This module provides comprehensive coverage of the concepts, architecture, and workflows needed to understand how AI systems interface with physical robots, particularly through the Robot Operating System 2 (ROS 2) framework.",
+      "sidebar": "tutorialSidebar"
+    },
+    "physical-ai-robotics/chapter-1-ros2-architecture": {
+      "id": "physical-ai-robotics/chapter-1-ros2-architecture",
+      "title": "Chapter 1: ROS 2 Architecture for Humanoids",
+      "description": "Learning Objectives",
+      "sidebar": "tutorialSidebar"
+    },
+    "physical-ai-robotics/chapter-2-python-agents": {
+      "id": "physical-ai-robotics/chapter-2-python-agents",
+      "title": "Chapter 2: Python Agents and Robot Control",
+      "description": "Learning Objectives",
+      "sidebar": "tutorialSidebar"
+    },
+    "physical-ai-robotics/chapter-3-urdf-modeling": {
+      "id": "physical-ai-robotics/chapter-3-urdf-modeling",
+      "title": "Chapter 3: Modeling the Body with URDF",
+      "description": "Learning Objectives",
+      "sidebar": "tutorialSidebar"
+    },
+    "physical-ai-robotics/index": {
+      "id": "physical-ai-robotics/index",
+      "title": "The Robotic Nervous System (ROS 2)",
+      "description": "Welcome to the educational module on Physical AI & Humanoid Robotics. This module covers the fundamental concepts of ROS 2 (Robot Operating System 2) as the \"nervous system\" for humanoid robots.",
+      "sidebar": "tutorialSidebar"
+    },
+    "physical-ai-robotics/learning-objectives": {
+      "id": "physical-ai-robotics/learning-objectives",
+      "title": "Learning Objectives",
+      "description": "This document outlines the learning objectives for the \"Physical AI & Humanoid Robotics\" module. These objectives provide clear goals for what students should understand after completing each chapter.",
+      "sidebar": "tutorialSidebar"
+    }
+  }
+}

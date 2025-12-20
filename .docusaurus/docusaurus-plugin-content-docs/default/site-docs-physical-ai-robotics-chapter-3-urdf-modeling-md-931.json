@@ -1,0 +1,24 @@
+{
+  "id": "physical-ai-robotics/chapter-3-urdf-modeling",
+  "title": "Chapter 3: Modeling the Body with URDF",
+  "description": "Learning Objectives",
+  "source": "@site/docs/physical-ai-robotics/chapter-3-urdf-modeling.md",
+  "sourceDirName": "physical-ai-robotics",
+  "slug": "/physical-ai-robotics/chapter-3-urdf-modeling",
+  "permalink": "/hackathone01/physical-ai-robotics/chapter-3-urdf-modeling",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/physical-ai-robotics/chapter-3-urdf-modeling.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5,
+    "title": "Chapter 3: Modeling the Body with URDF"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 2: Python Agents and Robot Control",
+    "permalink": "/hackathone01/physical-ai-robotics/chapter-2-python-agents"
+  }
+}

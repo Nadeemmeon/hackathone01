@@ -1,0 +1,28 @@
+{
+  "id": "physical-ai-robotics/chapter-2-python-agents",
+  "title": "Chapter 2: Python Agents and Robot Control",
+  "description": "Learning Objectives",
+  "source": "@site/docs/physical-ai-robotics/chapter-2-python-agents.md",
+  "sourceDirName": "physical-ai-robotics",
+  "slug": "/physical-ai-robotics/chapter-2-python-agents",
+  "permalink": "/hackathone01/physical-ai-robotics/chapter-2-python-agents",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/physical-ai-robotics/chapter-2-python-agents.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "Chapter 2: Python Agents and Robot Control"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 1: ROS 2 Architecture for Humanoids",
+    "permalink": "/hackathone01/physical-ai-robotics/chapter-1-ros2-architecture"
+  },
+  "next": {
+    "title": "Chapter 3: Modeling the Body with URDF",
+    "permalink": "/hackathone01/physical-ai-robotics/chapter-3-urdf-modeling"
+  }
+}
